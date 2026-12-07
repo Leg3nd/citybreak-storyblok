@@ -16,8 +16,8 @@
 		"vite-plugin-mkcert": "^2.1.0"
 	},
 	"dependencies": {
-		"@astrojs/netlify": "^8.2.6",
-		"@astrojs/node": "^11.1.8",
+		"@astrojs/netlify": "^8.2.14",
+		"@astrojs/node": "^11.1.15",
 		"@astrojs/vercel": "^11.0.10"
 	},
 	"overrides": {
